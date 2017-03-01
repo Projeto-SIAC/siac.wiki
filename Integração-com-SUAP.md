@@ -28,4 +28,5 @@ Com esses dois requerimentos, podemos oferecer:
 ***
 
 [1] Para oferecer o cadastramento da nota diretamente no SUAP, é preciso ter essa funcionalidade disponibilizada na API do SUAP
+
 [2] Professores podem montar avaliações para certificar alunos e outros usuários, como servidores administrativos
