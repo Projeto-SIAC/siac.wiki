@@ -15,3 +15,17 @@ Com a matrícula e senha, deve ser possível identificar o tipo de usuário e se
 Com a matrícula do aluno, deve ser possível acessar suas turmas/disciplinas, bem como seu curso e sua diretoria.
 
 Com a matrícula do professor, deve ser possível acessar suas turmas (e alunos) e disciplinas que ele pode lecionar.
+
+***
+
+Com esses dois requerimentos, podemos oferecer:
+
+- Cadastro e gerenciamento de questões por disciplinas
+- Realização de autoavaliações
+- Realização de avaliações acadêmicas [1]
+- Realização de avaliação de certificação [2]
+
+***
+
+[1] Para oferecer o cadastramento da nota diretamente no SUAP, é preciso ter essa funcionalidade disponibilizada na API do SUAP
+[2] Professores podem montar avaliações para certificar alunos e outros usuários, como servidores administrativos
