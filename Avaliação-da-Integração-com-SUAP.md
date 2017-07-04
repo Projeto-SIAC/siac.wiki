@@ -1,5 +1,3 @@
-# Avaliação da Integração com SUAP
-
 Já havíamos documentado [sobre uma integração básica com SUAP](Integração-com-SUAP). Neste novo documento, temos o objetivo de avaliar a [API (v2) do SUAP](https://suap.ifrn.edu.br/api/docs/).
 
 ## Autenticação e Autorização :white_check_mark: 
