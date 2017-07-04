@@ -12,22 +12,22 @@ Com os *endpoints* `/api/v2/minhas-informacoes/boletim/{ano_letivo}/{periodo_let
 
 Com os *endpoints* citados anteriormente, podemos obter as turmas dos alunos e dos professores.
 
-## Agendamento de Avaliação :red_circle:
+## Agendamento de Avaliação :no_entry_sign:
 
-Não há *endpoint* para tal. 
+Não há *endpoint* para tal. Está vetado por enquanto a inserção de dados no SUAP.
 
 ## Salas e Locais de Avaliação  :red_circle: 
 
-Não há *endpoint* para tal. 
+Não há *endpoint* para tal. Seria necessário, o `nome` e uma  `descrição` sobre a localização.
 
 ## Avaliação de Reposição e Justificação de Falta :red_circle: 
 
-Não há *endpoint* para tal.
+Não há *endpoint* para tal. Seria necessário, uma listagem dos alunos (com `matricula`) que justificaram e estão aptos para realizar a reposição.
 
-## Resultados de Avaliação :red_circle: 
+## Resultados de Avaliação :no_entry_sign:
 
-Não há *endpoint* para tal.
+Não há *endpoint* para tal. Está vetado por enquanto a inserção de dados no SUAP.
 
-## Envio de Mensagens :red_circle:
+## Envio de Mensagens :no_entry_sign:
 
-Não há *endpoint* para tal.
+Não há *endpoint* para tal. Está vetado por enquanto a inserção de dados no SUAP.
