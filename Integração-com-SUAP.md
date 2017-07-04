@@ -1,5 +1,7 @@
 Este documento visa apontar necessidades para ocorrer uma integração básica deste projeto, SIAC, com os dados do SUAP.
 
+> Veja [a avaliação da API (v2) do SUAP](Avaliação-da-Integração-com-SUAP).
+
 ## Autenticação e Autorização
 
 O SIAC deve ser acessado utilizando as credenciais do SUAP. O SUAP deve ainda informar, de acordo com a matrícula, a categoria do usuário: se aluno, professor ou servidor. A partir disso o SUAP deve oferecer o perfil do usuário com nome, foto, matricula, se professor ou aluno: turmas, período letivo atual; e se aluno: curso e diretoria.
